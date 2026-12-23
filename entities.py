@@ -56,7 +56,7 @@ class Player(pygame.sprite.Sprite):
 
     def __init__(self):
         super().__init__()
-        self.image = load_frame(*PLAYER_FRAME)
+        self.image = load_frame(*PLAYER_FRAME).copy()
         self.rect = self.image.get_rect(midbottom=(WIDTH // 2, HEIGHT - 10))
 
     def update(self, keys):
